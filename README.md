@@ -20,11 +20,3 @@ No, the lock file is only present while an operation that modifies infrastructur
 **State file with lock file:**  
 ![Lock file](lock-file.jpg)
 
-## Cleanup
-
-Run:
-```bash
-terraform destroy
-./scripts/delete-bucket my-terraform-backend-bucket-heathcliff #or whatever you named your bucket
-```
-
